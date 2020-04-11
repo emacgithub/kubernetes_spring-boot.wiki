@@ -1,4 +1,4 @@
-Welcome to the kubernetes_spring-boot wiki!
+Create a spring-boot application docker image and deploy it to Kubernetes
 
 # Steps
 1. Create [spring-boot docker image](https://github.com/emacgithub/docker/wiki) for spring boot app
