@@ -14,6 +14,9 @@
 * `kind: Deployment`<br />
    Specifies this is a deployment yaml
 * `springboot-deployment` is the name of this deployment and can be seen with the command `kubectl get deployment`
-* `replicas 5` will create 5 pods running our spring-boot image `nuttyoctopus/kubernetes_spring-boot`
+* `replicas 5` will create 5 pods running our spring-boot 
+image `nuttyoctopus/kubernetes_spring-boot`
+* `image: nuttyoctopus/kubernetes_spring-boot` is the docker image inserted into each container.
+* If it can't find the image locally it will look for it out on docker hub
 
 ![](images/deployment-yml.png)
