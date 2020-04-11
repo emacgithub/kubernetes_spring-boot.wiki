@@ -1,5 +1,6 @@
-[[images/service-yml.png]]
-[[images/deployent-yml.png]]
 
+## Service yml
 ![](images/service-yml.png)
-![](images/deployent-yml.png)
+
+## deployment yml
+![](images/deployment-yml.png)
