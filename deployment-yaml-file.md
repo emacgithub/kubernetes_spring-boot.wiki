@@ -11,4 +11,9 @@
 ![](images/service-yml.png)
 
 ## deployment yaml
+* `kind: Deployment`<br />
+   Specifies this is a deployment yaml
+* `springboot-deployment` is the name of this deployment and can be seen with the command `kubectl get deployment`
+* `replicas 5` will create 5 pods running our spring-boot image `nuttyoctopus/kubernetes_spring-boot`
+
 ![](images/deployment-yml.png)
