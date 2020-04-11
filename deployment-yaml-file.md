@@ -1,4 +1,11 @@
-
+* The service yaml and deployment yaml are in one yaml file called `deployment.yml` separated by the three dashes `---` which indicate new yaml file
+* `kind: Service`<br />
+   Specifies this is a service yaml file
+*  `springboot-service`<br />
+    This is the name of the kubernetes service displayed with `kubectl get services`
+* `springbootapp`z<br />
+   This is the app selector name used to find the corresponding app name in the deployment yaml section.  It will associate the service with that app.  In this case it is associated with with an app that will 5 pods running the image `nuttyoctopus/kubernetes_spring-boot` on port 8080
+* `port:8081` is the port we use in our url `localhost:8081/hello`
 ## Service yml
 ![](images/service-yml.png)
 
